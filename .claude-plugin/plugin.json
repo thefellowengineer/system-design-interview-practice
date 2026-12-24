@@ -1,9 +1,10 @@
 {
   "name": "fellow-engineer-system-design-interview-practice",
   "displayName": "System Design Interview Practice",
-  "version": "0.1.5",
+  "icon": "./.claude-plugin/icon.png",
+  "version": "1.0.0",
   "license": "CC-BY-4.0",
-  "description": "Practice for system design interviews by reviewing existing architectures: find what would break, explain why, and say how you'd fix it. Starts with short, one-problem questions and builds up to bigger designs, with follow-up questions, scores for content and delivery, clearer wording and vocabulary from your own answers, and weak topics that come back in new scenarios until you spot them on your own.",
+  "description": "Practice for system design interviews by reviewing made-up architectures: find what would break, explain why, and say how you'd fix it. Starts with short, one-problem questions and builds up to bigger designs, with follow-up questions, scores for content and delivery, clearer wording and vocabulary from your own answers, and weak topics that come back in new scenarios until you spot them on your own.",
   "author": {
     "name": "Tamanna Gupta | The Fellow Engineer"
   },

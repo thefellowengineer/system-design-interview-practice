@@ -41,6 +41,8 @@ The differences below apply to combined questions and full designs:
 
 ## Sources
 
+For human readers. There is no need to open these during practice.
+
 - [What is expected at each level](https://www.hellointerview.com/blog/the-system-design-interview-what-is-expected-at-each-level), Evan King, Hello Interview
 - [Staff-level system design](https://www.hellointerview.com/blog/staff-level-system-design), Stefan Mai, Hello Interview
 - [Staff system design interview](https://igotanoffer.com/en/advice/staff-system-design-interview), IGotAnOffer

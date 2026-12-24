@@ -53,6 +53,14 @@ Scenarios are made up, and scores are Claude's judgment to guide your practice, 
 
 This plugin is instructions only. It runs no code of its own and sends your answers nowhere.
 
+## If something isn't working
+
+- **Claude doesn't start the practice:** mention "system design interview practice" in your message, or pick the skill from the `/` menu.
+- **Questions feel too easy or too hard:** say so, and Claude will change the size.
+- **Progress seems lost:** go back to the chat you practiced in, or paste your recap into the new one.
+
+For anything else, [open an issue on GitHub](https://github.com/thefellowengineer/system-design-interview-practice/issues).
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
